@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Photo Review</string>
+    <string name="nav_home">首頁</string>
+    <string name="nav_projects">專案</string>
+    <string name="nav_groups">AI 分組</string>
+    <string name="nav_review">審圖</string>
+    <string name="nav_settings">設定</string>
+    <string name="action_create_project">建立新專案</string>
+    <string name="action_import_photos">匯入照片</string>
+    <string name="action_import_gallery">相簿快速選取</string>
+    <string name="action_import_raw">檔案 / RAW 匯入</string>
+    <string name="action_export_csv">匯出 CSV</string>
+    <string name="label_offline_badge">本機離線運算</string>
+    <string name="label_pending_review">待審核</string>
+    <string name="label_approved">通過</string>
+    <string name="label_rejected">不通過</string>
+    <string name="label_favorite">收藏</string>
+    <string name="label_unassigned">待分類區</string>
+    <string name="label_ai_best_pick">AI 推薦最佳照片</string>
+    <string name="label_exif_missing">未提供</string>
+    <string name="mode_fast">快速模式</string>
+    <string name="mode_balanced">平衡模式</string>
+    <string name="mode_high">高精度模式</string>
+</resources>

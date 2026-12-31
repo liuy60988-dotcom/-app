@@ -1,0 +1,6 @@
+{
+  "name": "AI Photo Review",
+  "description": "完全離線的 Android 本機 AI 智慧攝影審圖工作站，支援相似照片自動分類、最佳照片推薦、EXIF 檢視、同步縮放比較與 CSV 報告匯出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
